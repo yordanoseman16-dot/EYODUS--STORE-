@@ -1,0 +1,59 @@
+DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+    <header>
+  <div class="logo">⚡ EYODUS Store</div>
+  <div class="cart-icon">🛒 Cart (<span id="cart-count">0</span>)</div>
+</header>
+
+<main>
+  <h2>Featured Products</h2>
+  <div class="product-grid">
+    <!-- Product 1 -->
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300" alt="Smart Watch">
+      <h3>Smart Watch</h3>
+      <p class="description">Track your fitness and stay connected.</p>
+      <p class="price">$49.99</p>
+      <button onclick="addToCart('Smart Watch')">Add to Cart</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300" alt="Wireless Headphones">
+      <h3>Wireless Headphones</h3>
+      <p class="description">High quality sound with noise cancellation.</p>
+      <p class="price">$29.99</p>
+      <button onclick="addToCart('Wireless Headphones')">Add to Cart</button>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=300" alt="Laptop">
+      <h3>Pro Laptop</h3>
+      <p class="description">Powerful performance for coding and design.</p>
+      <p class="price">$899.99</p>
+      <button onclick="addToCart('Pro Laptop')">Add to Cart</button>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=300" alt="Running Shoes">
+      <h3>Sports Sneakers</h3>
+      <p class="description">Comfortable and stylish for daily workouts.</p>
+      <p class="price">$65.00</p>
+      <button onclick="addToCart('Sports Sneakers')">Add to Cart</button>
+    </div>
+  </div>
+</main>
+
+
+    <script src="./script.js"></script>
+  </body>
+</html>
